@@ -1,0 +1,5 @@
+a=eval(input("Enter a list: "))
+b=max(a)
+a.remove(b)
+b=max(a)
+print("Second largets is ",b)
