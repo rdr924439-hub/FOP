@@ -50,7 +50,6 @@ int main()
         num2 /= cb;
     }
 
-    // Reverse the result
     while (cn > 0)
     {
         rem = cn % 10;
@@ -93,6 +92,7 @@ void hex(int numb)
     i++;
     numb/=16;
   }
+    printf("\nConverted number is: ");
     for(j=i-1;j>=0;j--)
        {
 	printf("%c",hexa[j]);
